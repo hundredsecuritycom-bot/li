@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
       { id: "video", type: "video", label: "ভিডিও", title: "আমাদের ভিডিও", visible: true },
       { id: "appointment", type: "appointment", label: "অ্যাপয়েন্টমেন্ট", title: "অ্যাপয়েন্টমেন্ট / অর্ডার", visible: true }
     ],
-    banner: { image: "assets/img/banner.jpg", title: "আপনার ব্যবসার জন্য সেরা সমাধান", sub: "প্রফেশনাল সার্ভিস, দ্রুত ডেলিভারি" },
+    banner: { image: "assets/img/banner.jpg", title: "", sub: "," },
     services: ["প্রোডাক্ট অ্যাড ভিডিও এডিটিং", "লোগো ডিজাইন", "ফেসবুক অ্যাড ক্যাম্পেইন", "3D অ্যানিমেশন"],
     products: [
       { title: "প্রোডাক্ট অ্যাড ভিডিও", desc: "আপনার প্রোডাক্টের জন্য আকর্ষণীয় বিজ্ঞাপন ভিডিও। অ্যাডমিন প্যানেল থেকে এই লেখা বদলে নিন। এখানে সার্ভিসের পুরো বিবরণ লিখতে পারবেন, যা 'আরও দেখুন' বাটনে ক্লিক করলে সম্পূর্ণ দেখা যাবে।", image: "", video: "" }
