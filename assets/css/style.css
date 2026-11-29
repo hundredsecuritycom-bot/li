@@ -60,3 +60,8 @@ input,textarea,select{width:100%;padding:10px;border:1px solid var(--b);border-r
 table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{border:1px solid var(--b);padding:5px 8px;text-align:left;vertical-align:top}
 .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--d);color:#fff;padding:10px 18px;border-radius:8px;z-index:200}
 @media(max-width:760px){.nav{display:none}.wa{font-size:.75rem;padding:7px 8px}}
+.banner img{max-width:100%;height:auto;max-height:380px;object-fit:contain;display:block}
+@media (max-width:768px){
+  .banner{min-height:auto;padding:12px}
+  .banner img{max-height:240px}
+}
